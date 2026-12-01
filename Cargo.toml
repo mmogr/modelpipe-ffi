@@ -77,7 +77,7 @@ modelpipe = "0.8.1"
 #
 # No default features: the one default, `cargo-metadata`, is the generator's,
 # and `bindgen` above turns it on with the rest of the generator.
-uniffi = { version = "0.32", default-features = false }
+uniffi = { version = "0.33", default-features = false }
 # Multi-thread, because modelpipe's futures are all Send (its own
 # `future_promises` pins that) and the pipe should not stall on one worker.
 tokio = { version = "1", features = ["rt-multi-thread"] }
