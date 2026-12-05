@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.8](https://github.com/mmogr/modelpipe-ffi/compare/build/v0.4.7...build/v0.4.8) - 2026-12-05
+
+### Other
+
+- *(release)* pin the v0.4.7 XCFramework checksum
+
 ## [0.4.7](https://github.com/mmogr/modelpipe-ffi/compare/build/v0.4.6...build/v0.4.7) - 2026-12-05
 
 ### Other
