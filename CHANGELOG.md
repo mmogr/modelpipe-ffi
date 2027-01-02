@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.8](https://github.com/mmogr/modelpipe-ffi/compare/build/v0.4.7...build/v0.4.8) - 2027-01-02
+
+### Other
+
+- *(deps)* the lock resolves every dependency to the newest version its range allows ([#96](https://github.com/mmogr/modelpipe-ffi/pull/96))
+- *(deps)* bump tokio from 1.54.1 to 1.54.2 in the cargo group ([#95](https://github.com/mmogr/modelpipe-ffi/pull/95))
+- *(deps)* bump release-plz/action ([#94](https://github.com/mmogr/modelpipe-ffi/pull/94))
+- *(release)* pin the v0.4.7 XCFramework checksum
+
 ## [0.4.7](https://github.com/mmogr/modelpipe-ffi/compare/build/v0.4.6...build/v0.4.7) - 2026-12-05
 
 ### Other
